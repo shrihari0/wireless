@@ -1,4 +1,4 @@
-# wireless
+# CPU FAN CONTROL 
 This is my First Repo
 <br>
 Access me 
